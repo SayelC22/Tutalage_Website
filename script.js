@@ -1,5 +1,5 @@
 // Replace this single value with the teacher's international phone number (digits only).
-const WHATSAPP_NUMBER = "REPLACE_WITH_ACTUAL_NUMBER";
+const WHATSAPP_NUMBER = "9830288143";
 const WHATSAPP_MESSAGE = `Hello Angshuman Guha Sir, I am interested in knowing more about Tutelage tuition classes.\n\nStudent Name:\nClass:\nBoard (CBSE/ICSE):\nSubjects:\nParent/Guardian Name:\n\nPlease share the relevant details.`;
 
 const COURSES = {
@@ -96,7 +96,7 @@ function renderCourses(board) {
       const icon = subject === "Mathematics" ? "∑" : subject === "Physics" ? "↗" : "⚗";
       return `<span class="subject-chip subject-${subject.toLowerCase()}"><i aria-hidden="true">${icon}</i>${subject}</span>`;
     }).join("");
-    return `<article class="course-card" style="--card-delay:${index * 60}ms"><div class="course-card-top"><span class="course-board">${board} <i>·</i> 20${course.className}</span><span class="course-class">${course.className}<small>CLASS</small></span></div><h3>Class ${Number(course.className)} <span>Programme</span></h3><div class="subject-list">${subjectMarkup}</div>${course.jee ? '<div class="jee-label">✳ &nbsp;JEE MAIN FOCUSED MATHEMATICS</div>' : '<div class="course-spacer"></div>'}<div class="course-meta"><div><span>FREQUENCY</span><strong>${course.frequency}</strong></div><div><span>DURATION</span><strong>${course.duration}</strong></div></div><a class="course-enquire" data-whatsapp href="#contact">Enquire about Class ${Number(course.className)} <span>↗</span></a></article>`;
+    return `<article class="course-card" style="--card-delay:${index * 60}ms"><div class="course-card-top"><span class="course-board">${board}</span><span class="course-class">${course.className}<small>CLASS</small></span></div><h3>Class ${Number(course.className)} <span>Programme</span></h3><div class="subject-list">${subjectMarkup}</div>${course.jee ? '<div class="jee-label">✳ &nbsp;JEE MAIN FOCUSED MATHEMATICS</div>' : '<div class="course-spacer"></div>'}<div class="course-meta"><div><span>FREQUENCY</span><strong>${course.frequency}</strong></div><div><span>DURATION</span><strong>${course.duration}</strong></div></div><a class="course-enquire" data-whatsapp href="#contact">Enquire about Class ${Number(course.className)} <span>↗</span></a></article>`;
   }).join("");
   grid.setAttribute("aria-labelledby", `tab-${board.toLowerCase()}`);
   attachWhatsAppLinks(grid);
@@ -302,10 +302,12 @@ function renderAchievementCards() {
     image.closest(".achievement-photo-frame").innerHTML = achievementPhotoPlaceholder();
   }, { once: true }));
 }
+let achievementAlignTimer = null;
 function scrollAchievementCardIntoView(card) {
   const trackBox = achievementCards.getBoundingClientRect();
   const cardBox = card.getBoundingClientRect();
-  const left = achievementCards.scrollLeft + cardBox.left - trackBox.left - (achievementCards.clientWidth - cardBox.width) / 2;
+  const trackPadding = parseFloat(getComputedStyle(achievementCards).paddingLeft) || 0;
+  const left = achievementCards.scrollLeft + cardBox.left - trackBox.left - trackPadding;
   achievementCards.scrollTo({ left, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
 }
 function selectAchievement(id, { focus = false, scroll = true } = {}) {
@@ -328,10 +330,18 @@ function selectAchievement(id, { focus = false, scroll = true } = {}) {
   void card.offsetWidth;
   card.classList.add("is-detail-entering");
   if (focus) card.querySelector("[data-achievement-id]").focus();
-  if (scroll) scrollAchievementCardIntoView(card);
+  if (scroll) {
+    clearTimeout(achievementAlignTimer);
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reducedMotion) scrollAchievementCardIntoView(card);
+    else achievementAlignTimer = setTimeout(() => {
+      if (selectedAchievementId === id) scrollAchievementCardIntoView(card);
+    }, 520);
+  }
 }
 function collapseAchievementDetails() {
   const previousId = selectedAchievementId;
+  clearTimeout(achievementAlignTimer);
   selectedAchievementId = null;
   achievementCards.classList.remove("has-expanded");
   achievementCards.querySelectorAll(".achievement-card").forEach(card => {
@@ -341,8 +351,8 @@ function collapseAchievementDetails() {
     button.setAttribute("aria-expanded", "false");
     card.querySelector(".achievement-inline-detail").hidden = true;
   });
-  if (window.matchMedia("(max-width: 850px)").matches) achievementCards.scrollTo({ left: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-  achievementCards.querySelector(`[data-achievement-id="${CSS.escape(previousId || "")}"]`)?.focus();
+  achievementCards.scrollTo({ left: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  achievementCards.querySelector(`[data-achievement-id="${CSS.escape(previousId || "")}"]`)?.focus({ preventScroll: true });
 }
 renderAchievementCards();
 achievementCards.addEventListener("click", event => {
