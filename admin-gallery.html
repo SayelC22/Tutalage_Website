@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff"><title>Gallery Manager | Tutelage</title>
+  <link rel="icon" href="/assets/illustrations/Blue%20Staircase%20App%20Icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="admin-gallery.css">
+  <script src="admin-gallery.js" defer></script>
+</head>
+<body class="gallery-admin-page">
+  <header class="gallery-admin-header"><a class="brand" href="/" aria-label="Back to Tutelage home"><img class="brand-mark-image" src="assets/illustrations/Blue%20Staircase%20App%20Icon.png" alt=""><span class="brand-copy"><strong>TUTELAGE</strong><small>GALLERY MANAGER</small></span></a><a class="admin-back-link" href="/">Back to website <span aria-hidden="true">&#8599;</span></a></header>
+  <main class="gallery-admin-main">
+    <section class="admin-login-card" id="admin-login-card" aria-labelledby="admin-title">
+      <p class="section-kicker">TEACHER ACCESS</p><h1 id="admin-title">Gallery Manager</h1><p class="admin-intro">Sign in to organise albums and manage photographs shared with the Tutelage community.</p>
+      <div class="admin-setup-notice" id="admin-setup-notice" role="status" hidden></div>
+      <form class="admin-login-form" id="admin-login-form"><label for="admin-password">Admin password</label><input id="admin-password" name="password" type="password" autocomplete="current-password" required><button class="button button-primary" type="submit">Sign in securely <span aria-hidden="true">&#8594;</span></button><p class="admin-message" id="login-message" role="alert"></p></form>
+    </section>
+    <section class="admin-dashboard" id="admin-dashboard" hidden>
+      <div class="admin-dashboard-heading"><div><p class="section-kicker">TUTELAGE PHOTOGRAPHS</p><h1>Gallery Manager</h1><p class="admin-intro">Upload photos, organise them into albums, and publish only images with recorded permission.</p></div><button class="admin-logout" id="admin-logout" type="button">Sign out</button></div>
+      <div class="admin-notice" id="admin-notice" role="status" aria-live="polite"></div>
+      <section class="admin-panel" aria-labelledby="album-heading"><div class="admin-panel-heading"><div><p class="admin-step">01 / ORGANISE</p><h2 id="album-heading">Albums</h2></div></div>
+        <form class="album-create-form" id="album-create-form"><label>Album name<input name="title" maxlength="100" placeholder="Annual Picnic 2026" required></label><label>Category<select name="category" required><option value="outings">Picnics &amp; Outings</option><option value="classroom">Classroom Moments</option><option value="activities">Student Activities</option><option value="celebrations">Celebrations</option><option value="group">Group Memories</option></select></label><label>Event date<input type="date" name="eventDate"></label><label class="album-description-field">Description<textarea name="description" maxlength="1000" rows="2" placeholder="A short note about this album"></textarea></label><button class="button button-primary" type="submit">Create album <span aria-hidden="true">+</span></button></form>
+        <div class="admin-album-list" id="admin-album-list"></div>
+      </section>
+      <section class="admin-panel" aria-labelledby="upload-heading"><div class="admin-panel-heading"><div><p class="admin-step">02 / ADD PHOTOS</p><h2 id="upload-heading">Upload photographs</h2><p>Select several files. Each photo is checked and uploaded as an unpublished draft.</p></div></div>
+        <div class="upload-options"><label>Album<select id="upload-album"><option value="">No album</option></select></label><label>Category<select id="upload-category"><option value="outings">Picnics &amp; Outings</option><option value="classroom">Classroom Moments</option><option value="activities">Student Activities</option><option value="celebrations">Celebrations</option><option value="group">Group Memories</option></select></label><label class="upload-caption-field">Shared caption (optional)<input id="upload-caption" maxlength="600" placeholder="Add a note for these photographs"></label></div>
+        <label class="consent-attestation"><input id="upload-consent" type="checkbox"><span>I confirm that documented parent or guardian permission is in place for every identifiable student in these photographs.</span></label>
+        <input id="gallery-file-picker" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" multiple hidden>
+        <div class="gallery-dropzone" id="gallery-dropzone" role="button" tabindex="0" aria-controls="gallery-file-picker"><span class="dropzone-icon" aria-hidden="true">&#8593;</span><strong>Drop photographs here</strong><span>or <button type="button" class="file-picker-button" id="open-file-picker">choose files</button></span><small>JPG, PNG or WEBP · up to 4 MB per photograph</small></div>
+        <div class="upload-preview-list" id="upload-preview-list"></div><div class="upload-actions"><button class="button button-primary" id="upload-submit" type="button" disabled>Upload selected photos</button><button class="admin-secondary" id="clear-upload-queue" type="button" disabled>Remove all</button></div><p class="upload-progress-text" id="upload-progress-text" role="status"></p>
+      </section>
+      <section class="admin-panel" aria-labelledby="photos-heading"><div class="admin-panel-heading admin-photo-heading"><div><p class="admin-step">03 / REVIEW &amp; PUBLISH</p><h2 id="photos-heading">Photographs</h2><p>Drag photos to reorder. Save edits before publishing.</p></div><button class="admin-secondary" id="refresh-photos" type="button">Refresh</button></div>
+        <div class="bulk-toolbar"><label class="bulk-select-all"><input id="select-all-photos" type="checkbox"> Select all</label><span id="bulk-count">0 selected</span><button class="admin-secondary" id="bulk-publish" type="button" disabled>Publish selected</button><button class="admin-secondary" id="bulk-unpublish" type="button" disabled>Unpublish selected</button></div>
+        <div class="admin-photo-list" id="admin-photo-list"></div>
+      </section>
+    </section>
+  </main>
+  <footer class="admin-footer"><span>Private teacher controls · Unpublished photographs stay private.</span><a href="/#gallery">View public gallery</a></footer>
+</body>
+</html>

@@ -1,0 +1,673 @@
+{
+  "workbooksInspected": 10,
+  "validSourceRecords": 570,
+  "displayedPublicRecords": 570,
+  "withheldNameReviewRows": 8,
+  "groups": [
+    {
+      "academicYear": "2013–14",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 33,
+      "validNamedRecords": 33,
+      "reviewRows": 0,
+      "worksheets": [
+        "X_cbse"
+      ],
+      "displayedRecords": 33,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2013–14",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 27,
+      "validNamedRecords": 27,
+      "reviewRows": 0,
+      "worksheets": [
+        "12_CBSE"
+      ],
+      "displayedRecords": 27,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2013–14",
+      "board": "ISC",
+      "class": "Class XII",
+      "sourceCandidateRows": 8,
+      "validNamedRecords": 7,
+      "reviewRows": 1,
+      "worksheets": [
+        "12_ISC"
+      ],
+      "displayedRecords": 7,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2017–18",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 55,
+      "validNamedRecords": 54,
+      "reviewRows": 1,
+      "worksheets": [
+        "x"
+      ],
+      "displayedRecords": 54,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2017–18",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 36,
+      "validNamedRecords": 36,
+      "reviewRows": 0,
+      "worksheets": [
+        "XII"
+      ],
+      "displayedRecords": 36,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2018–19",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 35,
+      "validNamedRecords": 34,
+      "reviewRows": 1,
+      "worksheets": [
+        "X"
+      ],
+      "displayedRecords": 34,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2018–19",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 37,
+      "validNamedRecords": 35,
+      "reviewRows": 2,
+      "worksheets": [
+        "XII"
+      ],
+      "displayedRecords": 35,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2019–20",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 31,
+      "validNamedRecords": 31,
+      "reviewRows": 0,
+      "worksheets": [
+        "X"
+      ],
+      "displayedRecords": 31,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2019–20",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 15,
+      "validNamedRecords": 14,
+      "reviewRows": 1,
+      "worksheets": [
+        "XII"
+      ],
+      "displayedRecords": 14,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2020–21",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 26,
+      "validNamedRecords": 26,
+      "reviewRows": 0,
+      "worksheets": [
+        "CBSE X"
+      ],
+      "displayedRecords": 26,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2020–21",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 33,
+      "validNamedRecords": 33,
+      "reviewRows": 0,
+      "worksheets": [
+        "CBSE XII"
+      ],
+      "displayedRecords": 33,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2020–21",
+      "board": "ICSE",
+      "class": "Class X",
+      "sourceCandidateRows": 9,
+      "validNamedRecords": 9,
+      "reviewRows": 0,
+      "worksheets": [
+        "ICSE"
+      ],
+      "displayedRecords": 9,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2021–22",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 21,
+      "validNamedRecords": 21,
+      "reviewRows": 0,
+      "worksheets": [
+        "X"
+      ],
+      "displayedRecords": 21,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2021–22",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 19,
+      "validNamedRecords": 19,
+      "reviewRows": 0,
+      "worksheets": [
+        "XII"
+      ],
+      "displayedRecords": 19,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2021–22",
+      "board": "ICSE",
+      "class": "Class X",
+      "sourceCandidateRows": 7,
+      "validNamedRecords": 7,
+      "reviewRows": 0,
+      "worksheets": [
+        "Sheet3"
+      ],
+      "displayedRecords": 7,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2022–23",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 21,
+      "validNamedRecords": 19,
+      "reviewRows": 2,
+      "worksheets": [
+        "X"
+      ],
+      "displayedRecords": 19,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2022–23",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 23,
+      "validNamedRecords": 23,
+      "reviewRows": 0,
+      "worksheets": [
+        "XII"
+      ],
+      "displayedRecords": 23,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2023–24",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 5,
+      "validNamedRecords": 5,
+      "reviewRows": 0,
+      "worksheets": [
+        "X"
+      ],
+      "displayedRecords": 5,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2023–24",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 36,
+      "validNamedRecords": 36,
+      "reviewRows": 0,
+      "worksheets": [
+        "XII"
+      ],
+      "displayedRecords": 36,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2023–24",
+      "board": "ICSE",
+      "class": "Class X",
+      "sourceCandidateRows": 4,
+      "validNamedRecords": 4,
+      "reviewRows": 0,
+      "worksheets": [
+        "ICSE"
+      ],
+      "displayedRecords": 4,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2024–25",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 38,
+      "validNamedRecords": 38,
+      "reviewRows": 0,
+      "worksheets": [
+        "X"
+      ],
+      "displayedRecords": 38,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2024–25",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 18,
+      "validNamedRecords": 18,
+      "reviewRows": 0,
+      "worksheets": [
+        "XII"
+      ],
+      "displayedRecords": 18,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2025–26",
+      "board": "CBSE",
+      "class": "Class X",
+      "sourceCandidateRows": 27,
+      "validNamedRecords": 27,
+      "reviewRows": 0,
+      "worksheets": [
+        "X"
+      ],
+      "displayedRecords": 27,
+      "reconciled": true
+    },
+    {
+      "academicYear": "2025–26",
+      "board": "CBSE",
+      "class": "Class XII",
+      "sourceCandidateRows": 14,
+      "validNamedRecords": 14,
+      "reviewRows": 0,
+      "worksheets": [
+        "XII"
+      ],
+      "displayedRecords": 14,
+      "reconciled": true
+    }
+  ],
+  "files": [
+    {
+      "workbook": "2013_X_XII.xlsx",
+      "academicYear": "2013–14",
+      "worksheets": [
+        {
+          "worksheet": "12_CBSE",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 29,
+          "candidateRows": 27,
+          "validNamedRecords": 27,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "X_cbse",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 35,
+          "candidateRows": 33,
+          "validNamedRecords": 33,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "12_ISC",
+          "board": "ISC",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 10,
+          "candidateRows": 8,
+          "validNamedRecords": 7,
+          "reviewRows": 1,
+          "status": "mapped with review items"
+        }
+      ]
+    },
+    {
+      "workbook": "2018.xlsx",
+      "academicYear": "2017–18",
+      "worksheets": [
+        {
+          "worksheet": "x",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 57,
+          "candidateRows": 55,
+          "validNamedRecords": 54,
+          "reviewRows": 1,
+          "status": "mapped with review items"
+        },
+        {
+          "worksheet": "XII",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 38,
+          "candidateRows": 36,
+          "validNamedRecords": 36,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "Sheet3",
+          "board": null,
+          "class": null,
+          "sourceNonEmptyRows": 0,
+          "candidateRows": 0,
+          "validNamedRecords": 0,
+          "reviewRows": 0,
+          "status": "empty worksheet"
+        }
+      ]
+    },
+    {
+      "workbook": "2019.xlsx",
+      "academicYear": "2018–19",
+      "worksheets": [
+        {
+          "worksheet": "X",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 38,
+          "candidateRows": 35,
+          "validNamedRecords": 34,
+          "reviewRows": 1,
+          "status": "mapped with review items"
+        },
+        {
+          "worksheet": "XII",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 40,
+          "candidateRows": 37,
+          "validNamedRecords": 35,
+          "reviewRows": 2,
+          "status": "mapped with review items"
+        },
+        {
+          "worksheet": "Sheet3",
+          "board": null,
+          "class": null,
+          "sourceNonEmptyRows": 0,
+          "candidateRows": 0,
+          "validNamedRecords": 0,
+          "reviewRows": 0,
+          "status": "empty worksheet"
+        }
+      ]
+    },
+    {
+      "workbook": "2020.xlsx",
+      "academicYear": "2019–20",
+      "worksheets": [
+        {
+          "worksheet": "X",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 34,
+          "candidateRows": 31,
+          "validNamedRecords": 31,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "XII",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 18,
+          "candidateRows": 15,
+          "validNamedRecords": 14,
+          "reviewRows": 1,
+          "status": "mapped with review items"
+        },
+        {
+          "worksheet": "Sheet3",
+          "board": null,
+          "class": null,
+          "sourceNonEmptyRows": 0,
+          "candidateRows": 0,
+          "validNamedRecords": 0,
+          "reviewRows": 0,
+          "status": "empty worksheet"
+        }
+      ]
+    },
+    {
+      "workbook": "2021.xlsx",
+      "academicYear": "2020–21",
+      "worksheets": [
+        {
+          "worksheet": "CBSE X",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 28,
+          "candidateRows": 26,
+          "validNamedRecords": 26,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "CBSE XII",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 35,
+          "candidateRows": 33,
+          "validNamedRecords": 33,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "ICSE",
+          "board": "ICSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 11,
+          "candidateRows": 9,
+          "validNamedRecords": 9,
+          "reviewRows": 0,
+          "status": "mapped"
+        }
+      ]
+    },
+    {
+      "workbook": "2022.xlsx",
+      "academicYear": "2021–22",
+      "worksheets": [
+        {
+          "worksheet": "X",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 23,
+          "candidateRows": 21,
+          "validNamedRecords": 21,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "XII",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 21,
+          "candidateRows": 19,
+          "validNamedRecords": 19,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "Sheet3",
+          "board": "ICSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 9,
+          "candidateRows": 7,
+          "validNamedRecords": 7,
+          "reviewRows": 0,
+          "status": "mapped"
+        }
+      ]
+    },
+    {
+      "workbook": "2023.xlsx",
+      "academicYear": "2022–23",
+      "worksheets": [
+        {
+          "worksheet": "X",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 23,
+          "candidateRows": 21,
+          "validNamedRecords": 19,
+          "reviewRows": 2,
+          "status": "mapped with review items"
+        },
+        {
+          "worksheet": "XII",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 25,
+          "candidateRows": 23,
+          "validNamedRecords": 23,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "Sheet3",
+          "board": null,
+          "class": null,
+          "sourceNonEmptyRows": 0,
+          "candidateRows": 0,
+          "validNamedRecords": 0,
+          "reviewRows": 0,
+          "status": "empty worksheet"
+        }
+      ]
+    },
+    {
+      "workbook": "2023-24.xlsx",
+      "academicYear": "2023–24",
+      "worksheets": [
+        {
+          "worksheet": "XII",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 38,
+          "candidateRows": 36,
+          "validNamedRecords": 36,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "ICSE",
+          "board": "ICSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 6,
+          "candidateRows": 4,
+          "validNamedRecords": 4,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "X",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 7,
+          "candidateRows": 5,
+          "validNamedRecords": 5,
+          "reviewRows": 0,
+          "status": "mapped"
+        }
+      ]
+    },
+    {
+      "workbook": "2024_25.xlsx",
+      "academicYear": "2024–25",
+      "worksheets": [
+        {
+          "worksheet": "X",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 40,
+          "candidateRows": 38,
+          "validNamedRecords": 38,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "XII",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 20,
+          "candidateRows": 18,
+          "validNamedRecords": 18,
+          "reviewRows": 0,
+          "status": "mapped"
+        }
+      ]
+    },
+    {
+      "workbook": "2025-26.xlsx",
+      "academicYear": "2025–26",
+      "worksheets": [
+        {
+          "worksheet": "X",
+          "board": "CBSE",
+          "class": "Class X",
+          "sourceNonEmptyRows": 29,
+          "candidateRows": 27,
+          "validNamedRecords": 27,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "XII",
+          "board": "CBSE",
+          "class": "Class XII",
+          "sourceNonEmptyRows": 16,
+          "candidateRows": 14,
+          "validNamedRecords": 14,
+          "reviewRows": 0,
+          "status": "mapped"
+        },
+        {
+          "worksheet": "Sheet3",
+          "board": null,
+          "class": null,
+          "sourceNonEmptyRows": 0,
+          "candidateRows": 0,
+          "validNamedRecords": 0,
+          "reviewRows": 0,
+          "status": "empty worksheet"
+        }
+      ]
+    }
+  ],
+  "privacy": "Counts and workbook structure only; no student names, marks, or identifiers."
+}

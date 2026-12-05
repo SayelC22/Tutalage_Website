@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex,nofollow"><title>Results Approval | Tutelage</title>
+  <link rel="icon" href="/assets/illustrations/Blue%20Staircase%20App%20Icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/admin-gallery.css"><link rel="stylesheet" href="/admin-results.css">
+  <script src="/admin-results.js" defer></script>
+</head>
+<body class="gallery-admin-page results-admin-page">
+  <header class="gallery-admin-header"><a class="brand" href="/" aria-label="Back to Tutelage home"><img class="brand-mark-image" src="/assets/illustrations/Blue%20Staircase%20App%20Icon.png" alt=""><span class="brand-copy"><strong>TUTELAGE</strong><small>RESULTS APPROVAL</small></span></a><a class="admin-back-link" href="/results">View public archive <span aria-hidden="true">↗</span></a></header>
+  <main class="gallery-admin-main">
+    <section class="admin-login-card" id="admin-login-card" aria-labelledby="admin-title">
+      <p class="section-kicker">TEACHER ACCESS</p><h1 id="admin-title">Results Approval</h1><p class="admin-intro">Import the private workbook normalization and approve each student record only after publication permission has been confirmed.</p>
+      <div class="admin-setup-notice" id="admin-setup-notice" role="status" hidden></div>
+      <form class="admin-login-form" id="admin-login-form"><label for="admin-password">Admin password</label><input id="admin-password" name="password" type="password" autocomplete="current-password" required><button class="button button-primary" type="submit">Sign in securely <span aria-hidden="true">→</span></button><p class="admin-message" id="login-message" role="alert"></p></form>
+    </section>
+    <section class="admin-dashboard" id="admin-dashboard" hidden>
+      <div class="admin-dashboard-heading"><div><p class="section-kicker">PRIVATE STUDENT RECORDS</p><h1>Results Approval</h1><p class="admin-intro">Imported data stays private until each record has publication permission and is explicitly approved.</p></div><button class="admin-logout" id="admin-logout" type="button">Sign out</button></div>
+      <div class="admin-notice" id="admin-notice" role="status" aria-live="polite"></div>
+      <section class="admin-panel" aria-labelledby="import-title"><div class="admin-panel-heading"><div><p class="admin-step">01 / IMPORT</p><h2 id="import-title">Import normalized results</h2><p>Run <code>python tools/import-results.py</code>, then select <code>../tutelage-private-results/results.pending.json</code>. Re-importing replaces the stored set and returns every record to pending.</p></div></div>
+        <div class="results-import-actions"><label class="results-file-picker">Choose private import JSON<input id="results-import-file" type="file" accept="application/json,.json"></label><span id="results-import-name">No import file selected</span><button class="button button-primary" id="results-import-submit" type="button" disabled>Import as pending <span>↓</span></button></div>
+        <p class="results-import-privacy">The importer strips roll numbers, dates of birth, admit-card IDs, school and centre numbers before this file is created. The imported records are not public unless approved below.</p>
+      </section>
+      <section class="admin-panel" aria-labelledby="audit-title"><div class="admin-panel-heading"><div><p class="admin-step">02 / SOURCE AUDIT</p><h2 id="audit-title">Import validation report</h2><p id="results-audit-summary">Import a dataset to compare source worksheet rows with normalized records and public display counts.</p></div><button class="admin-secondary" id="refresh-results" type="button">Refresh</button></div><div class="results-audit-table-wrap"><table class="results-audit-table"><thead><tr><th>Source workbook / worksheet</th><th>Year · Board · Class</th><th>Source candidates</th><th>Imported</th><th>Published</th><th>Review rows</th><th>Status</th></tr></thead><tbody id="results-audit-body"><tr><td colspan="7">No import report available.</td></tr></tbody></table></div></section>
+      <section class="admin-panel" aria-labelledby="review-title"><div class="admin-panel-heading"><div><p class="admin-step">03 / REVIEW &amp; APPROVE</p><h2 id="review-title">Student records</h2><p>Only approved records appear in the public archive. Potential duplicates stay in the import and are flagged for review.</p></div></div>
+        <div class="results-admin-filters"><label>Publication status<select id="admin-filter-status"><option value="all">All statuses</option><option value="pending">Pending</option><option value="approved">Approved</option><option value="hidden">Hidden</option></select></label><label>Year<select id="admin-filter-year"><option value="all">All years</option></select></label><label>Class<select id="admin-filter-class"><option value="all">All classes</option></select></label><label>Board<select id="admin-filter-board"><option value="all">All boards</option></select></label><label>Search by student name<input id="admin-filter-search" type="search" placeholder="Search privately"></label></div>
+        <div class="results-bulk-approval"><label><input id="bulk-results-consent" type="checkbox"><span>I confirm publication permission is recorded for every matching student and result in this filter.</span></label><button class="admin-secondary" id="approve-filtered-results" type="button" disabled>Approve matching pending records</button></div>
+        <p id="admin-results-count" class="admin-results-count" aria-live="polite"></p><div id="admin-results-list" class="admin-results-list"></div><button class="admin-secondary results-admin-more" id="admin-results-more" type="button" hidden>Show more records</button>
+      </section>
+    </section>
+  </main>
+  <footer class="admin-footer"><span>Private teacher controls · Student results remain hidden until approved.</span><a href="/results">View public archive</a></footer>
+</body>
+</html>
